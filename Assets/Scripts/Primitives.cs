@@ -16,3 +16,10 @@ public enum Team
     Player1,
     Player2,
 }
+
+public enum GameStatus
+{
+    None,
+    Select,
+    Move,
+}
